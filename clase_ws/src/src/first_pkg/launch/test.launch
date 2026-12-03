@@ -1,0 +1,30 @@
+<launch>
+        <node pkg="first_pkg" exec="controller" name="controller"/>
+
+        <node pkg="turtlesim" exec="turtlesim_node" name="tortu"/>
+
+        <node pkg="first_pkg" exec="hello" name="NiceToMeetU" args="arg1 arg2" output="screen"/>
+
+        <node pkg="first_pkg" exec="actuator" name="actuator" launch-prefix="mate-terminal --tab --title='actuator' -x "/>
+        
+</launch>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!--
+                <remap from="/turtle1/cmd_vel" to="/PioneerP3DX/cmd_vel"/>
+            -->
+    

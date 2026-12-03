@@ -1,0 +1,4 @@
+string reason
+---
+int32[5] mov
+int32 total
